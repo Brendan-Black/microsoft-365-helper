@@ -1,0 +1,14 @@
+{
+  "name": "microsoft-365-helper",
+  "displayName": "Microsoft 365 Helper",
+  "version": "1.0.0",
+  "description": "Tags every Microsoft Teams message Claude sends with [CLAUDE], so people know who wrote it, and formats it to read well in Teams.",
+  "author": {
+    "name": "Brendan Black",
+    "url": "https://github.com/Brendan-Black"
+  },
+  "homepage": "https://github.com/Brendan-Black/microsoft-365-helper",
+  "repository": "https://github.com/Brendan-Black/microsoft-365-helper",
+  "license": "Unlicense",
+  "keywords": ["teams", "microsoft-365", "disclosure", "formatting"]
+}
