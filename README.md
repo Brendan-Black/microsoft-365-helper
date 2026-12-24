@@ -26,6 +26,17 @@ Install it at user scope and it covers every folder you open. There is nothing t
   HTML with sensible spacing.
 - **Blocks** the message if it can't be tagged, and tells Claude why.
 
+## What it changes
+
+It changes the input of three of the connector's tools before they run:
+
+- `teams_send_chat_message`
+- `teams_send_channel_message`
+- `teams_reply_channel_message`
+
+In each, `body` gets the tag and the formatting, and `bodyType` is set to `html`. Every other tool call passes through
+unchanged.
+
 ## What it doesn't do
 
 - It doesn't ask you before sending. Claude Code's own permission settings do that.

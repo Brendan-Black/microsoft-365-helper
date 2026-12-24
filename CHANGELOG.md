@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-24)
+
+- **README:** names the three Teams tools whose input the plugin changes, and how. The code is the same as 1.0.0.
+
 ## 1.0.0 (2026-12-24)
 
 First public release.

@@ -1,7 +1,7 @@
 {
   "name": "microsoft-365-helper",
   "displayName": "Microsoft 365 Helper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tags every Microsoft Teams message Claude sends with [CLAUDE], so people know who wrote it, and formats it to read well in Teams.",
   "author": {
     "name": "Brendan Black",
