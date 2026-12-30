@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-30)
+
+- **License:** MIT, instead of the Unlicense. The code is the same as 1.0.1.
+
 ## 1.0.1 (2026-12-24)
 
 - **README:** names the three Teams tools whose input the plugin changes, and how. The code is the same as 1.0.0.

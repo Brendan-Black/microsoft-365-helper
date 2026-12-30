@@ -62,6 +62,6 @@ Each rule is one file under `hooks/rules/`, called from `hooks/register.ts`. To 
 
 ## License
 
-Public domain, under the [Unlicense](LICENSE). Copy it, change it, share it; no credit needed.
+MIT. See [LICENSE](LICENSE).
 
 Not affiliated with Microsoft or Anthropic.
